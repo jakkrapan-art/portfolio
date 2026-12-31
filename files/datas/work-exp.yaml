@@ -1,0 +1,11 @@
+current:
+  organization: Debuz Company Limited
+  start: "2022-06-16"
+  position: Game Developer (Unity)
+  detail:
+    - Develop and maintain game clients using Unity and C#.
+    - Optimize game clients to avoid crashes and improve performance.
+    - Develop game clients using Phaser.
+    - Develop and maintain game servers using TypeScript and Lua.
+    - Develop admin tools using JavaScript and TypeScript to help the team work more efficiently.
+other: []

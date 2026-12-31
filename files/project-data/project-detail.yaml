@@ -1,0 +1,74 @@
+# Projects appear on the page in this order.
+#
+# play.type:
+#   game     - runs inside the page. For an itch.io game use its embed address
+#              (https://itch.io/embed-upload/<upload id>); itch.io blocks other links.
+#   video    - plays inside the page, using a youtube-nocookie.com/embed address.
+#   download - shows a "Download for Windows" button.
+# play.page_url is optional: where "Open in a new tab" goes, if not play.url.
+
+- id: 4
+  project_name: "Defeed"
+  engine: "Unity"
+  cover: "./project-thumbnails/defeed.webp"
+  description: "A team game made for Boss Rush Game Jam 2024. Grow ingredients, cook them, and feed the boss to make it happy."
+  my_responsibility:
+    - "Main programmer"
+    - "Boss design"
+    - "Combat tuning"
+  play:
+    type: "game"
+    url: "./games/defeed/index.html"
+    note: "Runs in your browser (30 MB). Needs a keyboard."
+
+- id: 2
+  project_name: "One Min Farmer"
+  engine: "Unity"
+  cover: "./files/images/one_min_farmer/farm-01.png"
+  screenshots:
+    - "./files/images/one_min_farmer/farm-tutor.png"
+    - "./files/images/one_min_farmer/farm-upgrade.png"
+  description: "A mini farming game where players manage their farm and resources within a one-minute time limit to pay off their debts."
+  my_responsibility:
+    - "Designed core game mechanics"
+    - "Implemented debt payment system"
+    - "Implemented farm upgrade system"
+    - "Implemented animal and player animation system"
+    - "Animated player and animals"
+  play:
+    type: "game"
+    url: "https://itch.io/embed-upload/8120925?color=c6cf7b"
+    page_url: "https://jakkrapan-art.itch.io/one-min-farm"
+    note: "Runs in your browser. Best on a computer."
+
+- id: 1
+  project_name: "Dungeon Escapist"
+  engine: "Unity"
+  cover: "./project-thumbnails/dungeon_escapist.webp"
+  screenshots:
+    - "./files/images/dungeon_escapist/minigame.jpg"
+    - "./files/images/dungeon_escapist/quick.jpg"
+    - "./files/images/dungeon_escapist/multiplayer.jpg"
+  description: "My thesis project, a multiplayer adventure game designed like a board game. Players must find the exit of the dungeon while avoiding traps and competing against other players."
+  my_responsibility:
+    - "Designed core game architecture"
+    - "Designed core gameplay mechanics"
+    - "Implemented minigame and quick game system"
+    - "Implemented lobby and multiplayer system"
+    - "Implemented items and inventory system"
+  play:
+    type: "video"
+    url: "https://www.youtube-nocookie.com/embed/UdYKGZGvDMY?autoplay=1"
+    page_url: "https://www.youtube.com/watch?v=UdYKGZGvDMY"
+
+- id: 3
+  project_name: "Village Defender"
+  engine: "Unity"
+  cover: "./files/images/village_defender/village-defense.png"
+  description: "My first jam game, with the theme SCALE. A tower defense game where players defend their village from waves of enemies, and must clean up the dead bodies to prevent the boss from scaling up."
+  my_responsibility:
+    - "Everything in the game, from design to implementation"
+  play:
+    type: "download"
+    url: "https://jakkrapan-art.itch.io/village-defender"
+    note: "26 MB, on itch.io."
