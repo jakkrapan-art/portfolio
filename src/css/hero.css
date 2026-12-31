@@ -1,0 +1,88 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#8fd3ee, #d5f0ee);
+}
+
+.hero-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  padding-block: 14px;
+}
+
+.hero-nav a {
+  padding-block: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-nav a:hover {
+  text-decoration: underline;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: end;
+  min-height: 500px;
+}
+
+.hero-text {
+  z-index: 3;
+  padding-bottom: 170px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+}
+
+.hero-text p {
+  margin: 12px 0 24px;
+  font-size: 21px;
+}
+
+.hero-photo {
+  z-index: 1;
+  width: min(420px, 100%);
+  height: auto;
+  margin: 0 auto 60px;
+}
+
+/* Stepped hills, like the ground tiles in the games */
+.hill {
+  position: absolute;
+  inset: auto 0 0;
+}
+
+.hill-back {
+  height: 210px;
+  background: var(--grass-light);
+  clip-path: polygon(0 40%, 8% 40%, 8% 30%, 18% 30%, 18% 20%, 34% 20%, 34% 32%, 48% 32%, 48% 22%, 60% 22%, 60% 10%, 80% 10%, 80% 0, 92% 0, 92% 14%, 100% 14%, 100% 100%, 0 100%);
+}
+
+.hill-front {
+  z-index: 2;
+  height: 104px;
+  background: var(--grass);
+  clip-path: polygon(0 0, 12% 0, 12% 16%, 30% 16%, 30% 32%, 52% 32%, 52% 18%, 70% 18%, 70% 32%, 88% 32%, 88% 12%, 100% 12%, 100% 100%, 0 100%);
+}
+
+@media (max-width: 760px) {
+  .hero-nav {
+    justify-content: flex-start;
+  }
+
+  .hero-content {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .hero-text {
+    padding: 24px 0 20px;
+  }
+
+  .hero-photo {
+    width: 280px;
+  }
+}

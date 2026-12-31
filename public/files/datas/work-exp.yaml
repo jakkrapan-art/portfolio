@@ -3,9 +3,9 @@ current:
   start: "2022-06-16"
   position: Game Developer (Unity)
   detail:
-    - Develop and Maintainance Game client using Unity and C# for scripting.
-    - Optimization Game client for avoid crash and improve performance.
-    - Develop Game client using Phaser.
-    - Develop and Maintainance Game server using TypeScript, Lua.
-    - Develop tool for admin to help team can work more efficiently using JavaScript, TypeScript.
+    - Develop and maintain game clients using Unity and C#.
+    - Optimize game clients to avoid crashes and improve performance.
+    - Develop game clients using Phaser.
+    - Develop and maintain game servers using TypeScript and Lua.
+    - Develop admin tools using JavaScript and TypeScript to help the team work more efficiently.
 other: []

@@ -1,19 +1,17 @@
-import NavBar from "../components/navbar";
-import Profile from "../components/profile";
-import ProfileImage from "../components/profile-image";
-import ProjectShowcase from "../components/project-showcase";
+import Contact from '../components/contact';
+import Hero from '../components/hero';
+import ProjectShowcase from '../components/project-showcase';
+import WorkExperience from '../components/work-exp';
 
-import WorkExperience from "../components/work-exp";
-
-export function Home()
-{
+export function Home() {
   return (
-    <div className="home">
-      <NavBar/>
-      <ProfileImage/>
-      <Profile/>
-      <WorkExperience/>
-      <ProjectShowcase/>
-    </div>
-  )
+    <>
+      <Hero />
+      <main>
+        <WorkExperience />
+        <ProjectShowcase />
+        <Contact />
+      </main>
+    </>
+  );
 }

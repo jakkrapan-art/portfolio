@@ -1,75 +1,30 @@
-.work-experience {
-  width: 100%;
+.work {
+  padding-block: 20px 64px;
+  background: var(--grass);
+  color: #fff;
 }
 
-.content {
-  margin-top: -25px;
-  overflow: hidden;
-  transition: height 0.25s ease;
+.job {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 20px 40px;
 }
 
-.short-content, .full-content {
-  display: block;
-  width: 100%;
-  height: auto;
-
-  padding: 10px;
+.job + .job {
+  margin-top: 40px;
 }
 
-.content .expand-btn {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.job h3 {
+  margin-bottom: 8px;
+  font-size: 27px;
 }
 
-.expand-btn input {
-  border-radius: 10px;
-  border-width: 3px;
-
-  width: 95%;
-  height: 35px;
-
-  font-size: larger;
-  font-weight: bold;
+.job li + li {
+  margin-top: 8px;
 }
 
-.expand-btn.hide
-{
-  display: none;
-}
-
-.header {
-  display: flex;
-  margin-bottom: 0px;
-}
-
-.toggle-btn
-{
-  width: 100%;
-}
-
-.work-organization
-{
-  font-size: medium;
-  font-weight: bold;
-  margin-bottom: 6px;
-}
-
-.work-detail .header
-{
-  font-size: medium;
-  font-weight: bold;
-  margin-top: 15px;
-  margin-bottom: 15px;
-}
-
-.work-detail-item
-{
-  margin-bottom: 5px;
-}
-
-.work-detail-item:last-child
-{
-  margin-bottom: 0;
+@media (max-width: 760px) {
+  .job {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

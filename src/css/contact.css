@@ -1,0 +1,21 @@
+.contact {
+  padding-block: 64px;
+  background: var(--wood);
+  color: #fff;
+}
+
+.contact-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.contact-list dd {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.contact-list a {
+  display: inline-block;
+  padding-block: 6px;
+}
